@@ -17,6 +17,37 @@
 
 # Команды и их описание
 
+root@srv1:/etc/default# nano /etc/default/grub
+
+-- используем редактор чтобы отключить параметр GRUB_TIMEOUT_STYLE=hidden и задать GRUB_TIMEOUT
+
+root@srv1:/etc/default# grep -i GRUB_TIMEOUT /etc/default/grub
+
+-- смотрим что получилось
+
+root@srv1:/etc/default# update-grub
+
+-- обновим конфигурацию grub (фактически пересобирается /boot/grub/grub.cfg)
+
+root@srv1:/etc/default# reboot
+
+-- перезагрузка
+
+<img width="451" height="393" alt="image" src="https://github.com/user-attachments/assets/fca0fd0e-2668-4ea8-b09f-b221149545ea" />
+
+-- теперь наблюдаем меню grub, для того чтобы попасть в систему без пароля изменим параметры текущей загрузки, жмем "e" и проваливаемся в редактор, где в конец строки начинающейся на linux добавим init=/bin/bash и нажмем Ctrl+X для загрузки с нашими изменениями
+
+<img width="524" height="444" alt="image" src="https://github.com/user-attachments/assets/bcf0e744-7a44-4f6b-9967-d356e2a74f83" />
+
+-- для того, чтобы можно было что-то сделать (например сменить пароль) перемонтируем рутовую фс в rw
+
+<img width="600" height="414" alt="image" src="https://github.com/user-attachments/assets/8ccea434-19b5-4d14-9f0a-75544012d284" />
+
+
+
+
+
+
 # Протокол выполнения
 
 # ------- включение меню grub -------
