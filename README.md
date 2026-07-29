@@ -32,20 +32,20 @@ root@srv1:/etc/default# reboot
 
 -- перезагрузка
 
-<img width="451" height="393" alt="image" src="https://github.com/user-attachments/assets/fca0fd0e-2668-4ea8-b09f-b221149545ea" />
+<img width="511" height="393" alt="image" src="https://github.com/user-attachments/assets/fca0fd0e-2668-4ea8-b09f-b221149545ea" />
 
 -- теперь наблюдаем меню grub, для того чтобы попасть в систему без пароля изменим параметры текущей загрузки, жмем "e" и проваливаемся в редактор, где в конец строки начинающейся на linux добавим init=/bin/bash и нажмем Ctrl+X для загрузки с нашими изменениями
 
-<img width="524" height="444" alt="image" src="https://github.com/user-attachments/assets/bcf0e744-7a44-4f6b-9967-d356e2a74f83" />
+<img width="511" height="444" alt="image" src="https://github.com/user-attachments/assets/bcf0e744-7a44-4f6b-9967-d356e2a74f83" />
 
 -- для того, чтобы можно было что-то сделать (например сменить пароль) перемонтируем рутовую фс в rw
 
-<img width="600" height="414" alt="image" src="https://github.com/user-attachments/assets/8ccea434-19b5-4d14-9f0a-75544012d284" />
+<img width="511" height="414" alt="image" src="https://github.com/user-attachments/assets/8ccea434-19b5-4d14-9f0a-75544012d284" />
 
 -- успешно сменил пароль для root
 -- теперь рассмотрим дополнительные опции загрузки
 
-<img width="456" height="389" alt="image" src="https://github.com/user-attachments/assets/74c4653d-14de-4458-a708-af0464b12b9a" />
+<img width="511" height="389" alt="image" src="https://github.com/user-attachments/assets/74c4653d-14de-4458-a708-af0464b12b9a" />
 
 -- выбираем свое ядро и recovery mode и попадаем в меню с инструментарием
 
