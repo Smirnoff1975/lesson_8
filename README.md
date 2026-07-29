@@ -14,7 +14,7 @@
 # Среда выполнения
   VM VirtualBox 7.0.10, OS Ubuntu 24.04.03, srv1, 192.168.0.111, фс на LVM
 
-# Команды и их описание
+# Команды и описание действий
 
 root@srv1:/etc/default# nano /etc/default/grub
 
